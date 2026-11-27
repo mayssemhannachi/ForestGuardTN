@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForestGuard TN - Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>🌲🔥 ForestGuard TN - Dashboard</h1>
+        <p>Systèmes Parallèles et Distribués - ISAMM</p>
+    </header>
+
+    <div class="container">
+        <!-- Carte de la grille -->
+        <div class="panel">
+            <h2>📍 Carte de la grille</h2>
+            <canvas id="grille-canvas" width="400" height="400"></canvas>
+            <p class="legend">
+                <span class="dot vert"></span> Station en ligne
+                <span class="dot rouge"></span> Station hors ligne
+                <span class="dot orange"></span> Feu détecté
+                <span class="dot bleu"></span> Camion
+            </p>
+        </div>
+
+        <!-- Stations -->
+        <div class="panel">
+            <h2>📡 Stations capteurs</h2>
+            <table id="table-stations">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Position</th>
+                        <th>Statut</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <!-- Incidents -->
+        <div class="panel">
+            <h2>🔥 Incidents</h2>
+            <table id="table-incidents">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Station</th>
+                        <th>Priorité</th>
+                        <th>Statut</th>
+                        <th>Camions</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <!-- Camions -->
+        <div class="panel">
+            <h2>🚒 Camions</h2>
+            <table id="table-camions">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Brigade</th>
+                        <th>Position</th>
+                        <th>État</th>
+                        <th>Incident</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <!-- Simulation -->
+        <div class="panel wide">
+            <h2>📊 Dernière simulation</h2>
+            <div id="info-simulation">
+                <p>Aucune simulation pour le moment...</p>
+            </div>
+            <canvas id="simulation-canvas" width="400" height="400"></canvas>
+        </div>
+    </div>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,23 @@
+{
+    "server_host": "127.0.0.1",
+    "server_port": 5000,
+    "web_port": 8080,
+    "nb_stations": 5,
+    "nb_brigades": 2,
+    "trucks_per_brigade": 3,
+    "grid_size": 50,
+    "monte_carlo_runs": 200,
+    "batch_size": 50,
+    "nb_workers": 4,
+    "simulation_steps": 12,
+    "heartbeat_interval": 3,
+    "heartbeat_timeout": 10,
+    "detection_temp_threshold": 45.0,
+    "detection_smoke_threshold": 0.6,
+    "detection_consecutive": 2,
+    "fire_base_probability": 0.3,
+    "propagation_threshold": 0.5,
+    "max_simulations": 2,
+    "max_connections": 80
+}
+

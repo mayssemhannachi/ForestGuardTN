@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Base de données SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.env/
+
+# IDE / Editeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Excalidraw (fichiers de présentation)
+*.excalidraw
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
